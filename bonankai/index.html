@@ -1,0 +1,117 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#071528">
+    <meta name="description" content="INOAC Polymer Lanka Bonenkai 2026 Service Awards Ceremony">
+
+    <title>BONENKAI 2026 | Service Awards Ceremony</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <main
+      class="presentation"
+      id="presentation"
+      aria-label="Bonenkai 2026 service awards presentation"
+    >
+
+      <!-- Background effects -->
+      <div class="ambient ambient--one" aria-hidden="true"></div>
+      <div class="ambient ambient--two" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="light-sweep" aria-hidden="true"></div>
+
+      <!-- Background waves -->
+      <div class="waves" aria-hidden="true">
+        <svg
+          class="wave-svg"
+          viewBox="0 0 1600 900"
+          preserveAspectRatio="none"
+        >
+          <path d="M-80 570C90 470 210 665 380 565S670 465 840 565s290 195 460 95 290-195 460-95" />
+          <path d="M-80 650C90 550 210 745 380 645s290-100 460 0 290 195 460 95 290-195 460-95" />
+          <path d="M-80 735C90 635 210 830 380 730s290-100 460 0 290 195 460 95 290-195 460-95" />
+        </svg>
+      </div>
+
+      <!-- Background sparkles -->
+      <div class="sparkles" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+        <i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+
+      <!-- Moving stars -->
+      <div class="moving-stars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Floating ornaments -->
+      <div class="floating-ornaments" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Continuous fireworks background -->
+      <div class="fireworks fireworks--background" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Header -->
+      <header class="topbar">
+        <div class="brand-lockup" aria-label="INOAC Polymer Lanka">
+          <span class="brand-logo-shell">
+            <img
+              class="brand-logo"
+              src="images/employees/logo.svg"
+              alt="INOAC"
+            >
+          </span>
+        </div>
+
+        <div class="event-label">
+          <span class="event-dot"></span>
+          BONENKAI
+          <span class="event-year">2026</span>
+        </div>
+      </header>
+
+      <!-- Presentation slides -->
+      <section
+        class="stage"
+        aria-live="off"
+        aria-label="Presentation slide"
+      >
+        <div class="slide-content" id="slide-content"></div>
+      </section>
+
+      <!-- Accessibility announcements -->
+      <div class="sr-only" id="announcer" aria-live="polite"></div>
+      <div class="sr-only" id="control-message" aria-live="assertive"></div>
+
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
